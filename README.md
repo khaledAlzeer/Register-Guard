@@ -148,4 +148,6 @@ The original project records also credit Mohammad with Planner and Results coord
 
 [Online CourseTree](screenshots/Online-CourseTree.png) · [Saved eligibility result](screenshots/Online-Results.png) · [Arabic mobile view](screenshots/Online-Advisor-AR.png) · [Manual deployment](https://github.com/khaledAlzeer/Register-Guard/actions/runs/52566700138)
 
-**Protected interactive AI demo** — Available in the authorized local setup. A hosted preview requires separate approval for protected source transfer and provider spending. The offline Advisor screenshots above show the local application. No public AI endpoint is available.
+**[Protected Modal catalog preview](https://kalzyr61--registerguard-catalog.us-east.modal.run/Register-Guard/)** — Individual sign-in required. This read-only deployment serves the approved static export. It supports the Catalog, CourseTree, Planner and saved single-course eligibility results. Live messaging and academic retrieval are disabled.
+
+**Interactive Advisor** — Available in the authorized local setup. The offline screenshots above show that version. A hosted AI service requires separate approval for protected source transfer and provider spending.
