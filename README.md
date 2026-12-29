@@ -10,7 +10,7 @@ RegisterGuard helps students understand prerequisites and compare their proposed
 
 The complete backend and frontend source are included. The public Catalog export and 61 synthetic single-course results are ready for local static use. Internal plan inputs, original syllabi, private indexes, evidence and traces require separate authorization.
 
-**[Open the public static demo](https://khaledAlzeer.github.io/Register-Guard/)** ? Explore the catalog and course relationships, then check a single course with an empty completed list.
+**[Open the public static demo](https://khaledAlzeer.github.io/Register-Guard/)** — Explore the catalog and course relationships, then check a single course with an empty completed list.
 
 ## Problem and objectives
 
@@ -144,4 +144,8 @@ The original project records also credit Mohammad with Planner and Results coord
 
 ## Demonstrations
 
-Live demo status — pending deployment. The personal static site and hosted preview await their respective publication and access approvals. The local captures above show the restricted application. A verified public URL will be added after deployment.
+**[Public static demo](https://khaledAlzeer.github.io/Register-Guard/)** — Live on GitHub Pages. Explore the 61-course catalog and CourseTree, or select Data Structures (0112212) with no completed courses or extra facts. The saved Core result identifies Object Oriented Programming (0112220) as a missing prerequisite. Live messaging is disabled in this demo.
+
+[Online CourseTree](screenshots/Online-CourseTree.png) · [Saved eligibility result](screenshots/Online-Results.png) · [Arabic mobile view](screenshots/Online-Advisor-AR.png) · [Manual deployment](https://github.com/khaledAlzeer/Register-Guard/actions/runs/52566700138)
+
+**Protected interactive AI demo** — Available in the authorized local setup. A hosted preview requires separate approval for protected source transfer and provider spending. The offline Advisor screenshots above show the local application. No public AI endpoint is available.
