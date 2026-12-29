@@ -80,7 +80,7 @@ def static_preview(directory, users):
 @app.function(
     image=image, cpu=(1, 1), memory=(3072, 3072), gpu=None,
     min_containers=0, max_containers=1, scaledown_window=20, timeout=30,
-    secrets=[modal.Secret.from_name("registerguard-catalog-access", required_keys=["RG_PREVIEW_USERS_JSON"])],
+    secrets=[modal.Secret.from_name("registerguard-catalog-access-v2", required_keys=["RG_PREVIEW_USERS_JSON"])],
     include_source=True,
 )
 @modal.concurrent(max_inputs=4)

@@ -152,7 +152,9 @@ The original project records also credit Mohammad with Planner and Results coord
 
 [Hosted CourseTree](screenshots/Modal-CourseTree.png) · [Saved Planner result](screenshots/Modal-Results.png) · [Arabic mobile view](screenshots/Modal-Advisor-AR.png)
 
-Open the protected link in Edge and sign in with your individual preview account. Request access privately from the coordinator. Direct navigation and links from other sites now reach the sign-in prompt. The preview rejects foreign origins, cross-site embeds and message requests.
+Open the protected link in Edge and sign in with your individual preview account. The instructor and team each have separate access. Obtain your credentials privately from the coordinator. Allow a few seconds for the first request after idle. Direct navigation and links from other sites reach the sign-in prompt. The preview rejects foreign origins, cross-site embeds and message requests.
+
+On 29 December 2026, all six accounts passed authentication and rejected cross-account passwords. Edge verified the 61-course Planner, CourseTree and Arabic mobile layout. The first authenticated request after deployment took 4.13 seconds. This was one observation, not a latency guarantee.
 
 **Interactive Advisor** — Available in the authorized local setup. The offline screenshots above show that version. Hosted AI requires source-owner authorization for the private data and provider payloads. The hosting allowance is reserved and no hosted AI calls have been made.
 
