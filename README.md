@@ -150,4 +150,10 @@ The original project records also credit Mohammad with Planner and Results coord
 
 **[Protected Modal catalog preview](https://kalzyr61--registerguard-catalog.us-east.modal.run/Register-Guard/)** — Individual sign-in required. This read-only deployment serves the approved static export. It supports the Catalog, CourseTree, Planner and saved single-course eligibility results. Live messaging and academic retrieval are disabled.
 
-**Interactive Advisor** — Available in the authorized local setup. The offline screenshots above show that version. A hosted AI service requires separate approval for protected source transfer and provider spending.
+[Hosted CourseTree](screenshots/Modal-CourseTree.png) · [Saved Planner result](screenshots/Modal-Results.png) · [Arabic mobile view](screenshots/Modal-Advisor-AR.png)
+
+Open the protected link in Edge and sign in with your individual preview account. Request access privately from the coordinator. Direct navigation and links from other sites now reach the sign-in prompt. The preview rejects foreign origins, cross-site embeds and message requests.
+
+**Interactive Advisor** — Available in the authorized local setup. The offline screenshots above show that version. Hosted AI requires source-owner authorization for the private data and provider payloads. The hosting allowance is reserved and no hosted AI calls have been made.
+
+The [Modal adapter](deploy/modal_catalog.py) serves only the reviewed Pages build. To reproduce it, use the Pages build instructions above and check that `frontend/dist` contains only the public export. Use a private Modal secret for individual accounts. The app uses one CPU container at most, 3 GiB memory and scales to zero after 20 seconds idle. The adapter pins the official preview hostname and secret name. Set your own exact HTTPS origin and secret name before deploying a separate instance. Keep private files outside the build directory.
