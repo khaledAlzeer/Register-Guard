@@ -10,6 +10,8 @@ RegisterGuard helps students understand prerequisites and compare their proposed
 
 The complete backend and frontend source are included. The public Catalog export and 61 synthetic single-course results are ready for local static use. Internal plan inputs, original syllabi, private indexes, evidence and traces require separate authorization.
 
+**[Open the public static demo](https://khaledAlzeer.github.io/Register-Guard/)** ? Explore the catalog and course relationships, then check a single course with an empty completed list.
+
 ## Problem and objectives
 
 A student can know a course name without knowing its prerequisite chain, the effect of a placement exemption, or whether a rule needs further review. The project aims to make those dependencies visible, preserve the student's current selections and explain the outcome in Arabic or English. It also aims to make uncertainty explicit and limit academic answers to verified, permitted evidence.
